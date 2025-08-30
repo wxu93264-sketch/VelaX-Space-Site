@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>帆影星际 VelaX · 商业航天公司</title>
+<link rel="stylesheet" href="style.css" />
+<script>
+function toggleTheme(){
+  document.body.classList.toggle("light");
+  if(document.body.classList.contains("light")){
+    localStorage.setItem("theme","light");
+  } else {
+    localStorage.setItem("theme","dark");
+  }
+}
+window.onload = function(){
+  if(localStorage.getItem("theme")==="light"){
+    document.body.classList.add("light");
+  }
+}
+</script>
+</head>
+<body>
+<header class="hero">
+  <div class="brand">
+    <img src="velax-logo.jpg" alt="VelaX Logo" class="logo">
+    <h1>帆影星际 VelaX</h1>
+  </div>
+  <p class="tagline">Sailing Beyond the Stars · 驶向更远的宇宙</p>
+  <nav class="nav">
+    <a href="index.html">首页</a>
+    <a href="timeline.html">发展历程</a>
+  </nav>
+  <button class="theme-toggle" onclick="toggleTheme()">切换主题</button>
+</header>
+
+<main>
+  <section class="card highlight">
+    <h2>公司简介 · About VelaX</h2>
+    <p><strong>中文：</strong><br>
+    帆影星际（VelaX）是一家致力于推动新一代商业航天发展的创新企业。公司以“驶向更远的宇宙”为愿景，专注于运载火箭、卫星星座、深空探测等核心方向，致力于为全球客户提供高性价比、高可靠性的航天运输与在轨服务。<br>
+    凭借自主研发能力与国际化合作网络，帆影星际正加速布局低地球轨道通信、地球观测与未来月球及深空探索任务，旨在成为全球商业航天的重要推动力量。</p>
+    
+    <p><strong>English:</strong><br>
+    <b>VelaX</b> is an innovative commercial space company dedicated to advancing the next generation of space technologies. With the vision of <i>“Sailing Beyond the Stars”</i>, VelaX focuses on launch vehicles, satellite constellations, and deep space exploration, providing cost-effective and reliable space transportation and on-orbit services for global clients.<br>
+    Through strong in-house R&D and international partnerships, VelaX is accelerating its efforts in LEO communications, Earth observation, and upcoming lunar and deep space missions, aiming to become a key driving force in the global space economy.</p>
+  </section>
+
+  <section class="card">
+    <h2>其他商业航天公司</h2>
+    <ul>
+      <li><b>SpaceX</b> – Falcon 火箭、Starlink 卫星星座</li>
+      <li><b>Blue Origin</b> – New Shepard、New Glenn</li>
+      <li><b>Rocket Lab</b> – Electron 火箭、小型卫星发射</li>
+      <li><b>OneWeb</b> – 全球卫星互联网网络</li>
+      <li><b>日本商业航天公司</b> – 轨道发射与在轨服务</li>
+      <li><b>中国蓝箭航天</b> – 运载火箭与低轨卫星应用</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 帆影星际 VelaX | Sailing Beyond the Stars</p>
+</footer>
+</body>
+</html>
